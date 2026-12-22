@@ -259,7 +259,7 @@ Available SPs:
 
 ## Screenshots
 
-<img width="959" height="437" alt="image" src="https://github.com/user-attachments/assets/8596231e-3fe3-4685-83af-92f7b0c2fcc7" />
+<img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/fc0a9057-0ce2-44ed-9e0d-669f9bbac972" />
 
 <img width="959" height="436" alt="image" src="https://github.com/user-attachments/assets/5e76dc80-b5cc-4e3b-ab2a-7bdeda9e5a61" />
 
