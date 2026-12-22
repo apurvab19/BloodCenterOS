@@ -1,0 +1,36 @@
+# ── .NET Backend ──────────────────────────────────────────
+
+# Secrets — never commit these
+Backend/appsettings.Development.json
+Backend/appsettings.*.json
+!Backend/appsettings.json
+
+# Build output
+Backend/bin/
+Backend/obj/
+
+# User-specific Visual Studio files
+*.user
+.vs/
+Backend/.vs/
+
+# ── Frontend ──────────────────────────────────────────────
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/.env
+Frontend/.env.*
+Frontend/*.local
+
+# ── OS / Editor ───────────────────────────────────────────
+
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,27 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary:      #C8102E;
+  --primary-dark: #a50d26;
+  --accent:       #E63946;
+  --white:        #FFFFFF;
+  --bg:           #F5F5F5;
+  --border:       #A2A2A2;
+  --text:         #6F6F6F;
+  --text-dark:    #2d2d2d;
+  --sidebar-w:    240px;
+  --radius:       6px;
+  --shadow:       0 1px 4px rgba(0,0,0,0.10);
+  --shadow-md:    0 4px 12px rgba(0,0,0,0.12);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--text-dark);
+  background: var(--bg);
+}
+
+body { min-height: 100vh; }
+#root { min-height: 100vh; }
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: inherit; }
+input, select, textarea { font-family: inherit; font-size: 14px; }

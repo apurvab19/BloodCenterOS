@@ -1,0 +1,31 @@
+.wrapper { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+
+.th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--bg);
+  background: var(--white);
+  white-space: nowrap;
+}
+
+.tr:hover { background: #fafafa; }
+
+.td {
+  padding: 11px 14px;
+  font-size: 13px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--bg);
+}
+
+.empty {
+  text-align: center;
+  padding: 32px;
+  color: var(--text);
+  font-size: 13px;
+}
