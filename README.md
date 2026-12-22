@@ -254,3 +254,12 @@ Available SPs:
 - All timestamps are stored in UTC (`SYSUTCDATETIME()`).
 - Dapper does not support `DateOnly` — use `DateTime?` for all date fields in models.
 - `centerId` is embedded in the JWT. All data queries are automatically scoped to the logged-in user's center.
+
+---
+
+## Screenshots
+
+<img width="959" height="437" alt="image" src="https://github.com/user-attachments/assets/8596231e-3fe3-4685-83af-92f7b0c2fcc7" />
+
+<img width="959" height="434" alt="image" src="https://github.com/user-attachments/assets/37fcddbf-7163-4c54-8041-86d109616a7b" />
+
