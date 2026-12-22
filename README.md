@@ -229,23 +229,21 @@ Available SPs:
 
 ## Modules
 
-| Module            | Backend | Frontend | Route          | Status        |
-|-------------------|---------|----------|----------------|---------------|
-| Auth / Login      | ✅      | ✅       | `/login`       | Live          |
-| Dashboard         | ✅      | ✅       | `/`            | Live          |
-| Donor Management  | ✅      | ✅       | `/donors`      | Live          |
-| Donor Screening   | ✅      | ✅       | `/screening`   | Live          |
-| Blood Collection  | ⬜      | ⬜       | `/collection`  | In progress   |
-| Blood Testing     | ⬜      | ⬜       | `/testing`     | In progress   |
-| Inventory         | ⬜      | ⬜       | `/inventory`   | In progress   |
-| Hospital Requests | ⬜      | ⬜       | `/requests`    | In progress   |
-| Blood Issue       | ⬜      | ⬜       | `/issue`       | Deferred      |
-| Blood Camps       | ⬜      | ⬜       | `/camps`       | Deferred      |
-| Billing           | ⬜      | ⬜       | `/billing`     | Deferred      |
-| Reports           | ⬜      | ⬜       | `/reports`     | Deferred      |
-| Admin             | ⬜      | ⬜       | `/admin`       | Deferred      |
-
-> Deferred modules are commented out in `Sidebar.jsx` and can be re-enabled when ready.
+| Module            | Route          |
+|-------------------|----------------|
+| Auth / Login      | `/login`       |
+| Dashboard         | `/`            |
+| Donor Management  | `/donors`      |
+| Donor Screening   | `/screening`   |
+| Blood Collection  | `/collection`  |
+| Blood Testing     | `/testing`     |
+| Inventory         | `/inventory`   |
+| Hospital Requests | `/requests`    |
+| Blood Issue       | `/issue`       |
+| Blood Camps       | `/camps`       |
+| Billing           | `/billing`     |
+| Reports           | `/reports`     |
+| Admin             | `/admin`       |
 
 ---
 
